@@ -1,0 +1,100 @@
+{
+ "slug": "felix-solis-the-guvnor-tinto",
+ "rank_amazon": null,
+ "pos_lista300": null,
+ "lista": "pedido-tiago",
+ "data": "2026-11-27",
+ "status": "avaliado_base",
+ "confianca": "média",
+ "pendencias": [
+  "Preço da gôndola que o Tiago viu: informar valor e loja",
+  "Preço em 1 só fonte",
+  "Links de afiliado"
+ ],
+ "provado": false,
+ "vinho": {
+  "title": "The Guv'nor Tinto",
+  "produtor": "Félix Solís Avantis",
+  "tipo": "Tinto",
+  "pais": "Espanha",
+  "regiao": "Vino de España (base em La Mancha/Valdepeñas)",
+  "safra": null,
+  "uvas": "Tempranillo e Syrah",
+  "teor": 13.5,
+  "servir": "16 °C",
+  "estilo": "Seco, sem safra, com toque de carvalho"
+ },
+ "canal": "Supermercado",
+ "fontes": [
+  "https://www.felixsolis.com/en/wine/the-guvnor/",
+  "https://buscawine.com.br/tinto/felix-solis-the-guv-nor/NV",
+  "https://www.vivino.com/en/felix-solis-the-guv-nor-el-mandamas/w/5976255",
+  "https://www.majestic.co.uk/blog/inside-knowledge/meet-the-guv-nor-family"
+ ],
+ "preco": {
+  "referencia": 99.0,
+  "min": 99.0,
+  "max": 129.0,
+  "ajustes": [],
+  "fontes": [
+   "Buscawine (Loja Listada BW): R$ 99,00 (de R$ 129,00), 27/11/2026"
+  ]
+ },
+ "visual": {
+  "nota": 7.6
+ },
+ "aroma": {
+  "limpeza": 8.0,
+  "intensidade": 7.0,
+  "complexidade": 7.4,
+  "familias": [
+   "Frutas",
+   "Madeira",
+   "Especiarias"
+  ],
+  "top5": [
+   {
+    "nome": "Frutas vermelhas maduras",
+    "nivel": "pronunciado"
+   },
+   {
+    "nome": "Ameixa",
+    "nivel": "moderado"
+   },
+   {
+    "nome": "Baunilha",
+    "nivel": "moderado"
+   },
+   {
+    "nome": "Cereja",
+    "nivel": "moderado"
+   },
+   {
+    "nome": "Especiarias doces",
+    "nivel": "fraco"
+   }
+  ]
+ },
+ "paladar": {
+  "acidez": 6.0,
+  "corpo": 6.8,
+  "tanino_docura": 6.2,
+  "intensidade": 6.8,
+  "final": 6.4,
+  "final_segundos": 5,
+  "ajuste_equilibrio": 0.0,
+  "descritores": [
+   "Média — macia",
+   "Médio — redondo",
+   "Macio — tanino suave",
+   "Média — fruta madura e baunilha",
+   "Curto a médio — cerca de 5 segundos"
+  ]
+ },
+ "ancoras": {
+  "melhor_que_7": false
+ },
+ "foto": {
+  "status": "recebida (27/11/2026, foto na loja)"
+ }
+}
