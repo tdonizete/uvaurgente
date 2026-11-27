@@ -1,0 +1,97 @@
+{
+ "slug": "barramundi-sauvignon-blanc-2023",
+ "rank_amazon": null,
+ "pos_lista300": null,
+ "lista": "pedido-tiago",
+ "data": "2026-11-27",
+ "status": "avaliado_base",
+ "confianca": "média",
+ "pendencias": [
+  "Preço no Brasil: informar o preço da gôndola e a loja",
+  "Preço em menos de 2 fontes",
+  "Links de afiliado"
+ ],
+ "provado": false,
+ "vinho": {
+  "title": "Barramundi Sauvignon Blanc",
+  "produtor": "Barramundi Wines",
+  "tipo": "Branco",
+  "pais": "Austrália",
+  "regiao": "Murray Darling (South Eastern Australia)",
+  "safra": 2023,
+  "uvas": "Sauvignon Blanc",
+  "teor": 11.5,
+  "servir": "8 °C",
+  "estilo": "Seco, sem madeira"
+ },
+ "canal": "Supermercado",
+ "fontes": [
+  "https://www.vindom.shop/products/barramundi-wines-sauvignon-blanc?v=1a13105b7e4e",
+  "https://www.vivino.com/CH/en/barramundi-sauvignon-blanc/w/11165982",
+  "https://www.vivino.com/en/wineries/barramundi"
+ ],
+ "preco": {
+  "referencia": null,
+  "min": 60.0,
+  "max": 60.0,
+  "ajustes": [],
+  "fontes": []
+ },
+ "visual": {
+  "nota": 7.6
+ },
+ "aroma": {
+  "limpeza": 8.0,
+  "intensidade": 6.8,
+  "complexidade": 7.4,
+  "familias": [
+   "Frutas",
+   "Cítricos",
+   "Vegetal/herbáceo"
+  ],
+  "top5": [
+   {
+    "nome": "Maçã verde",
+    "nivel": "moderado"
+   },
+   {
+    "nome": "Lima",
+    "nivel": "moderado"
+   },
+   {
+    "nome": "Frutas tropicais",
+    "nivel": "moderado"
+   },
+   {
+    "nome": "Grama cortada",
+    "nivel": "moderado"
+   },
+   {
+    "nome": "Flores brancas",
+    "nivel": "fraco"
+   }
+  ]
+ },
+ "paladar": {
+  "acidez": 7.4,
+  "corpo": 5.6,
+  "tanino_docura": 7.2,
+  "intensidade": 6.4,
+  "final": 6.0,
+  "final_segundos": 5,
+  "ajuste_equilibrio": 0.0,
+  "descritores": [
+   "Alta — viva e refrescante",
+   "Leve — coerente com o estilo e os 11,5% de álcool",
+   "Seco — sem açúcar aparente",
+   "Moderada — fruta cítrica e tropical",
+   "Curto a médio — cerca de 5 segundos"
+  ]
+ },
+ "ancoras": {
+  "melhor_que_7": false
+ },
+ "foto": {
+  "status": "recebida (27/11/2026, foto na mão)"
+ }
+}
