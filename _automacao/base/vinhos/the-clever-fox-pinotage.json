@@ -1,0 +1,100 @@
+{
+ "slug": "the-clever-fox-pinotage",
+ "rank_amazon": null,
+ "pos_lista300": null,
+ "lista": "pedido-tiago",
+ "data": "2026-11-27",
+ "status": "avaliado_base",
+ "confianca": "média",
+ "pendencias": [
+  "Produtor diverge entre fontes (Overhex ou Badsberg): conferir no contrarrótulo",
+  "Links de afiliado"
+ ],
+ "provado": false,
+ "vinho": {
+  "title": "The Clever Fox Pinotage",
+  "produtor": "The Clever Fox (Western Cape)",
+  "tipo": "Tinto",
+  "pais": "África do Sul",
+  "regiao": "Western Cape",
+  "safra": null,
+  "uvas": "Pinotage",
+  "teor": 13.0,
+  "servir": "16 °C",
+  "estilo": "Seco, sem madeira, breve contato com as borras"
+ },
+ "canal": "Supermercado",
+ "fontes": [
+  "https://www.rappi.com.br/p/the-clever-fox-vinho-tinto-sul-afri-2393231",
+  "https://www.superadega.com.br/produtos/vin-afr-the-clever-fox-pinotage-750ml/",
+  "https://www.vivino.com/en/the-clever-fox-pinotage/w/10147013",
+  "https://winestyleonline.com/products/The-Clever-Fox-Pinotage-2021.html"
+ ],
+ "preco": {
+  "referencia": 49.9,
+  "min": 49.9,
+  "max": 83.9,
+  "ajustes": [],
+  "fontes": [
+   "Rappi: a partir de R$ 49,90, 27/11/2026",
+   "Super Adega: R$ 83,90 (R$ 79,71 no Pix), 27/11/2026"
+  ]
+ },
+ "visual": {
+  "nota": 7.6
+ },
+ "aroma": {
+  "limpeza": 8.0,
+  "intensidade": 6.8,
+  "complexidade": 7.4,
+  "familias": [
+   "Frutas",
+   "Especiarias",
+   "Doces/confeitaria"
+  ],
+  "top5": [
+   {
+    "nome": "Frutas negras maduras",
+    "nivel": "moderado"
+   },
+   {
+    "nome": "Cereja",
+    "nivel": "moderado"
+   },
+   {
+    "nome": "Framboesa",
+    "nivel": "moderado"
+   },
+   {
+    "nome": "Café",
+    "nivel": "fraco"
+   },
+   {
+    "nome": "Chocolate",
+    "nivel": "fraco"
+   }
+  ]
+ },
+ "paladar": {
+  "acidez": 6.6,
+  "corpo": 6.4,
+  "tanino_docura": 6.4,
+  "intensidade": 6.4,
+  "final": 6.2,
+  "final_segundos": 5,
+  "ajuste_equilibrio": 0.0,
+  "descritores": [
+   "Média — boa acidez",
+   "Médio — suculento",
+   "Macio — tanino moderado",
+   "Moderada — fruta escura e toque de café",
+   "Curto a médio — cerca de 5 segundos"
+  ]
+ },
+ "ancoras": {
+  "melhor_que_7": false
+ },
+ "foto": {
+  "status": "recebida (27/11/2026)"
+ }
+}
